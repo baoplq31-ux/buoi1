@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng ký môn học</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+    }
+    h2 {
+      text-align: center;
+    }
+    form {
+      width: 300px;
+      margin: 0 auto;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 100%;
+      padding: 5px;
+      margin-top: 5px;
+    }
+    .gender {
+      margin-top: 5px;
+    }
+    .gender input {
+      width: auto;
+    }
+    button {
+      margin-top: 15px;
+      padding: 8px 15px;
+      background-color: #4CAF50;
+      border: none;
+      color: white;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <h2>Đăng ký môn học</h2>
+  <form>
+    <label for="username">User Name</label>
+    <input type="text" id="username" name="username" placeholder="Nhập tên của bạn" required>
+
+    <label for="password">Mật khẩu</label>
+    <input type="password" id="password" name="password" required>
+
+    <label for="dob">Ngày sinh</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <label>Giới tính</label>
+    <div class="gender">
+      <input type="radio" id="male" name="gender" value="Nam">Nam <br>
+      <input type="radio" id="female" name="gender" value="Nữ">Nữ
+
+    </div>
+
+    <label for="course">Chọn môn học</label>
+    <select id="course" name="course">
+      <option value="basic">Tin học căn bản</option>
+      <option value="web">Lập trình website</option>
+      <option value="oop">Lập trình hướng đối tượng</option>
+      <option value="db">Cơ sở dữ liệu</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
