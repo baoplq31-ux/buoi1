@@ -7,13 +7,26 @@
     body {
       font-family: Arial, sans-serif;
       margin: 30px;
+      background: linear-gradient(135deg, #8879df, #7ee790);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh; /* căn giữa màn hình */
     }
     h2 {
       text-align: center;
+      margin-bottom: 20px;
+    }
+    .form-box {
+      background: white;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+      width: 320px;
+      animation: fadeIn 0.8s ease-in-out;
     }
     form {
-      width: 300px;
-      margin: 0 auto;
+      width: 100%;
     }
     label {
       display: block;
@@ -22,57 +35,71 @@
     }
     input, select {
       width: 100%;
-      padding: 5px;
+      padding: 7px;
       margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
     }
     .gender {
       margin-top: 5px;
     }
     .gender input {
       width: auto;
+      margin-right: 5px;
     }
     button {
       margin-top: 15px;
-      padding: 8px 15px;
+      padding: 10px 15px;
       background-color: #4CAF50;
       border: none;
+      border-radius: 6px;
       color: white;
       cursor: pointer;
-      font-size: 14px;
+      font-size: 15px;
+      width: 100%;
+      transition: 0.3s;
     }
     button:hover {
       background-color: #45a049;
     }
+
+    /* hiệu ứng xuất hiện */
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
   </style>
 </head>
 <body>
-  <h2>Đăng ký môn học</h2>
-  <form>
-    <label for="username">User Name</label>
-    <input type="text" id="username" name="username" placeholder="Nhập tên của bạn" required>
+  <div class="form-box">
+    <h2>Đăng ký môn học</h2>
+    <form>
+      <label for="username">User Name</label>
+      <input type="text" id="username" name="username" placeholder="Nhập tên của bạn" required>
 
-    <label for="password">Mật khẩu</label>
-    <input type="password" id="password" name="password" required>
+      <label for="password">Mật khẩu</label>
+      <input type="password" id="password" name="password" required>
 
-    <label for="dob">Ngày sinh</label>
-    <input type="date" id="dob" name="dob" required>
+      <label for="dob">Ngày sinh</label>
+      <input type="date" id="dob" name="dob" required>
 
-    <label>Giới tính</label>
-    <div class="gender">
-      <input type="radio" id="male" name="gender" value="Nam">Nam <br>
-      <input type="radio" id="female" name="gender" value="Nữ">Nữ
+      <label>Giới tính</label>
+      <div class="gender">
+        <input type="radio" id="male" name="gender" value="Nam">Nam <br>
+        <input type="radio" id="female" name="gender" value="Nữ">Nữ
+      </div>
 
-    </div>
+      <label for="course">Chọn môn học</label>
+      <select id="course" name="course">
+        <option value="basic">Tin học căn bản</option>
+        <option value="web">Lập trình website</option>
+        <option value="oop">Lập trình hướng đối tượng</option>
+        <option value="db">Cơ sở dữ liệu</option>
+      </select>
 
-    <label for="course">Chọn môn học</label>
-    <select id="course" name="course">
-      <option value="basic">Tin học căn bản</option>
-      <option value="web">Lập trình website</option>
-      <option value="oop">Lập trình hướng đối tượng</option>
-      <option value="db">Cơ sở dữ liệu</option>
-    </select>
-
-    <button type="submit">Submit</button>
-  </form>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
 </body>
 </html>

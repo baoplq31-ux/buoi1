@@ -5,19 +5,66 @@
   <title>Chương trình học - ngành lập trình</title>
   <style>
     body {
-      font-family: "Times New Roman", serif;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: linear-gradient(135deg, #f9d29d, #ffd1ff);
+      margin: 0;
+      padding: 20px;
     }
     h2 {
       text-align: center;
+      color: #333;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 30px;
+      font-size: 28px;
     }
     table {
       border-collapse: collapse;
-      width: 80%;
+      width: 85%;
       margin: 0 auto;
+      background-color: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease-in-out;
     }
-    th, td {
-      border: 1px solid black;
-      padding: 8px;
+    th {
+      background: #ff6f61;
+      color: white;
+      padding: 12px;
+      font-size: 16px;
+      text-transform: uppercase;
+    }
+    td {
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+      font-size: 15px;
+    }
+    tr:hover {
+      background-color: #ffe6e6;
+      transition: 0.3s;
+    }
+    .nhom1 {
+      background: #ffd699;
+      font-weight: bold;
+      text-align: center;
+    }
+    .nhom2 {
+      background: #99e6ff;
+      font-weight: bold;
+      text-align: center;
+    }
+    tr:last-child td {
+      text-align: center;
+      font-style: italic;
+      color: #888;
+      border: none;
+    }
+
+    /* Animation */
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
     }
   </style>
 </head>
@@ -65,7 +112,7 @@
       <td align="center">15</td>
     </tr>
     <tr>
-      <td rowspan="2" class="nhom2">II<br>Kỹ thuật lập trình (VB.NET)</td>
+      <td rowspan="2" class="nhom2">II<br>Kỹ thuật lập trình</td>
       <td>Nhập môn lập trình</td>
       <td align="center">36</td>
       <td align="center">60</td>
@@ -76,7 +123,9 @@
       <td align="center">60</td>
     </tr>
     <tr>
-      <td colspan="4">..........</td>
+      <td colspan="2"> Tổng số tiết </td>
+      <td>144</td>
+      <td>240</td>
     </tr>
   </table>
 </body>

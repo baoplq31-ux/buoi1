@@ -5,13 +5,79 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        p{text-align: center;}
+        body {
+            background-color: aqua;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center;     
+        }
+        b {
+            display: block;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        p {
+            text-align: center;
+            margin: 5px 0;
+        }
+
+        /* Khung trắng */
+        .box {
+            background-color: white;
+            padding: 20px 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        /* Icon trái tim */
+        .heart {
+            width: 30px;
+            height: 30px;
+            background-color: red;
+            position: relative;
+            transform: rotate(-45deg);
+            animation: beat 2s infinite; /* chậm hơn */
+            margin: 10px auto;
+        }
+        .heart::before,
+        .heart::after {
+            content: "";
+            width: 30px;
+            height: 30px;
+            background-color: red;
+            border-radius: 50%;
+            position: absolute;
+        }
+        .heart::before {
+            top: -15px;
+            left: 0;
+        }
+        .heart::after {
+            left: 15px;
+            top: 0;
+        }
+
+        @keyframes beat {
+            0%, 20%, 40%, 60%, 80%, 100% {
+                transform: scale(1) rotate(-45deg);
+            }
+            10%, 30%, 50%, 70%, 90% {
+                transform: scale(1.2) rotate(-45deg);
+            }
+        }
     </style>
 </head>
 <body>
-    <p>Chia sẻ kiến thức</p>
-    <p>Chào mừng các bạn đến với ngôn ngữ HTML</p>
-    <p>Học ngôn ngữ mới không khó, bạn cần tập đọc và tập viết</p>
-    <p>Thực hành và thao tác gõ từng dòng lệnh mới giúp bạn nhớ kiến thức và câu lệnh</p>
+    <div class="box">
+        <b>CHIA SẺ KIẾN THỨC</b>
+        <div class="heart"></div>
+        <p>Chào mừng các bạn đến với ngôn ngữ HTML</p>
+        <p>Học ngôn ngữ mới không khó, bạn cần tập đọc và tập viết!</p>
+        <p>Thực hành và thao tác gõ từng dòng lệnh mới giúp bạn nhớ kiến thức và câu lệnh!</p>
+    </div>
 </body>
 </html>
