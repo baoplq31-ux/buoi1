@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let day;
+switch (new Date().getDay()) {
+  case 0:
+  case 6:
+    day = "Weekend";
+		break;
+	case 1:
+	case 2:
+		day = "Start of week days";
+		break;
+	case 3:
+	case 4:
+	case 5:
+		day = "End of week days";
+		break;
+
+}
+console.log(day);// Not a weekend
+    </script>
+</body>
+</html>
